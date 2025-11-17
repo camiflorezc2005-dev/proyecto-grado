@@ -1,0 +1,9 @@
+
+/* /css/registro_proyecto.css */
+.container { max-width:700px;margin:40px auto;background:#fff;padding:20px;border-radius:8px; }
+label{display:block;margin-top:10px;font-weight:600}
+input, textarea { width:100%;padding:8px;border:1px solid #ddd;border-radius:6px }
+.actions{display:flex;gap:10px;margin-top:14px}
+button{padding:10px 14px;border-radius:8px;border:none;background:#0b6bd1;color:#fff;cursor:pointer}
+.hidden{display:none}
+#msg{margin-top:12px;padding:10px;border-radius:6px;background:#eef6ff;color:#084b7a}
